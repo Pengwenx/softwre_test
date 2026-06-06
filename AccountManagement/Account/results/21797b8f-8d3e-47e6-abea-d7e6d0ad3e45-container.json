@@ -1,0 +1,1 @@
+{"uuid": "7f1f6711-d4dd-4a0d-b742-c57451841e17", "children": ["8601aa28-034a-4f86-af87-e9d04335818b"], "befores": [{"name": "_django_set_urlconf", "status": "passed", "start": 1717751482469, "stop": 1717751482470}], "afters": [{"name": "_django_set_urlconf::0", "status": "passed", "start": 1717751486599, "stop": 1717751486599}], "start": 1717751482469, "stop": 1717751486599}

@@ -1,0 +1,1 @@
+{"uuid": "d49147ca-a4d3-44a1-89b2-65801d48b055", "children": ["5601b175-8285-44a5-b6f4-277718ccb9b6"], "befores": [{"name": "monkeypatch", "status": "passed", "start": 1717672579155, "stop": 1717672579156}], "afters": [{"name": "monkeypatch::0", "status": "passed", "start": 1717672579209, "stop": 1717672579209}], "start": 1717672579155, "stop": 1717672579209}

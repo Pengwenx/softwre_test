@@ -1,0 +1,43 @@
+# Python 环境
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+db.sqlite3
+db.sqlite3-journal
+
+*.pth
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.env
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# 日志
+*.log
+*.pid
+*.pot
+*.socket
+
+# 动态生成的媒体文件
+/media
+
+# Django static files
+/static
+
+# 备份文件
+*.bak
+
+# 其他
+.DS_Store
+*.csv
+*.tar.gz
+*.zip
+*~
